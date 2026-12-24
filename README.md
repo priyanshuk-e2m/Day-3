@@ -1,6 +1,7 @@
 # Day-3
 
 Lead form (static frontend) that posts a name and email to a FastAPI backend. The backend inserts the row into a Supabase `leads` table.
+Deployed Public URL: https://day-3-frontend-six.vercel.app/
 
 ## Setup
 
